@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="BorrowBuddy">
+  <defs>
+    <linearGradient id="bb-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#10294d"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="url(#bb-gradient)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.5 21.5a11 11 0 0 1 19.2-6.2"/>
+    <path d="M33.5 9.5v6.5H27"/>
+    <path d="M34.5 26.5a11 11 0 0 1-19.2 6.2"/>
+    <path d="M14.5 38.5V32H21"/>
+  </g>
+  <circle cx="24" cy="24" r="3.2" fill="#ffffff"/>
+</svg>
